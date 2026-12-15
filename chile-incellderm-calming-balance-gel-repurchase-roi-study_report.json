@@ -870,5 +870,9 @@
       ],
       "conclusion": "Cette étude empirique confirme que le Gel Apaisant INCELLDERM de RIMAN possède une forte efficacité clinique dans les divers microclimats du Chili, en particulier grâce aux technologies de Centella Asiatica et d'Acide Hyaluronique. Cependant, le succès commercial est actuellement entravé par des contraintes de chaîne d'approvisionnement ('Disponibilité Locale Limitée') plutôt que par une insatisfaction du produit. Le faible score NPS (-5.5) et les notes modérées d'équité de prix indiquent la nécessité d'une éducation client renforcée et d'une communication de valeur. Les priorités stratégiques doivent se concentrer sur l'expansion des réseaux de distribution locaux, l'exploitation des canaux de cliniques esthétiques B2B pour la crédibilité et le déploiement d'incitations basées sur des bundles mettant l'accent sur les résultats visibles plutôt que sur de simples réductions de prix. En comblant ces lacunes logistiques et éducatives, RIMAN peut améliorer considérablement les taux de conversion de l'essai au rituel complet et l'équité de marque à long terme sur le marché chilien."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
